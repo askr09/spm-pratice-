@@ -1,0 +1,10 @@
+LIBRARY MANAGEMENT SYSTEM
+
+Feature: User Registration
+
+Fields:
+1. Name
+2. Email
+3. Password
+
+Status: In Progress
